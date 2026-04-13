@@ -1,0 +1,238 @@
+<DOCTYPE html>
+<html land = "es">
+<title>Teach Summit 2026</title>
+	<! -- index.html -->
+<link rel="stylesheet" href="Styles.css">
+<head>
+	<meta charset= "UTF-8">
+</head>
+<body>
+	<main class="tarjeta">	
+	
+	<header>
+	<h1>🚀 Tech Summit 2026</h1>
+	<nav>
+
+		<a
+		href="#info">|Información</a>
+		<a
+		href="#agenda">|Agenda</a>
+		<a
+		href="#registro">|Inscripcion|</a>
+	</nav>
+	</header>
+
+	<main>
+		<section id = "info">
+			<h2>El evento del año</h2>
+			<p>Descubre las últimas tendencias en IA y Desarrollo Web.</p>
+			<img 
+				src="https://es.wikipedia.org/wiki/Cohete#/media/Archivo:Saturn-V-Apollo-4-VAB.jpg"
+				alt="Banner del evento"
+				width="300" 
+				height="200">
+			<h3>Video Teaser</h3>
+			<inframe
+				width = "560"
+				height = "315"
+				src ="https://www.youtube.com/watch?v=XZjm5oxtJSc&list=PL3ifSUf1MqVzG9I3f4ZkWenzLrqz7C1vE"
+				title = "Video del evento"
+				Style = "border:0"
+				allowfullscreen>
+			</inframe>
+			<hr> </section>
+			<h3>Datos Clave</h3>
+			<dl>
+				<dt>🎈 Ubicación</dt>
+				<dd>Palacio de congresos, Madrid.</dd>
+
+				<dt>🗓️ Fecha</dt>
+				<dd>15 de octubre, 2025</dd>
+			</dl>
+			<hr> </section>
+		<section id="agenda">
+			<h2>agenda del Día</h2>
+			<table 
+			border = "1"
+			width="100%">
+			<thead>
+				<tr>
+					<th>Hora</th>
+					<th>Charla</th>
+					<th>Sala</th>
+				</tr>
+			</thead>
+			<tbody>
+				<tr>
+					<td>09:00</td>
+					<td>Keytone de Apertura</td>
+					<td>Auditorio A</td>
+				</tr>
+				<tr>
+					<td>11:00</td>
+					<td>Inteligencia Artificial</td>
+					<td>Sala Beta</td>
+				</tr>
+				<tr>
+					<td>14:00</td>
+					<td 
+					colspan="2"
+					alng="center">🥘PAUSA PARA COMIDA (Buffet libre)</td>
+				</tr>
+			</tbody>
+		</table>
+		<hr> </section>
+		<h3>Preguntas Frecuentes (FAQ)</h3>
+		<details>
+			<summary>¿El evento es gratuito?</summary>
+			<p>No, pero tenemos becas para estudiantes.</p>
+		</details>
+		<details>
+			<summary>¿Hay código de vestimenta?</summary>
+			<p>Ven como quieras, somos progrmadores🤓.</p>
+		</details>
+	</section>
+
+	<hr> </section>
+	<figure>
+		<blockquote 
+		cite = "https://www.google.com/?safe=active&ssui=on">El mejor día de mi vida. Aprendí mas en un día que en un año de carrera</blockquote>
+		<figcaption>-Ana García, Desarrolladora Full Stack</figcaption>
+	</figure>
+	<hr>
+	<section id = "registro">
+		<h2>📝Inscribete ahora</h2>
+
+		<form 
+		action ="#"
+		method = "post">
+		<fieldset>
+			<legend>Datos Personales</legend>
+			<label
+			for="monbre">Nombre Completo:
+			</label>
+
+			<input type="text" id="nombre"
+			name = "nombre" required placeholder="Tu nombre">
+			<br><br>
+
+			<label 
+			for = "email">Email comporativo:
+			</label>
+			<input type="email" id="email"
+			name = "email" required placeholder="Tu email">
+			<br><br>
+			<label for = "movil">Móvil (9 Dígitos):
+			</label>
+			<input type="tel" id="movil"
+			name = "movil" pattern = "[0-9]{9}"
+			title = "Dene contener 9 números"
+			required placeholder="Tu Telefono">
+			<br><br>
+		</fieldset>
+
+		<fieldset>
+			<legend>Preferencias del Evento</legend>
+
+			<label for = "taller">Elige un taller:</label>
+			<select id = "taller" name = "taller">
+				<option value = "" disable selected>
+					-- Selecione una opción --
+				</option>
+
+				<option value = "html">HTML avanzado
+				</option>
+				<option value = "css">CSS GRID
+				</option>
+				<option value = "js">JavaScript Moderno
+				</option>
+			</select>
+			<br><br>
+
+			<p>Nivel de experiencia: </p>
+
+			<input type="radio" id = "jr" 
+		name="nivel" value = "junior">
+			<label for = "jr">Junior</label>
+
+			<input type="radio" id = "mid" 
+		name="nivel" value = "mid" checked>
+			<label for = "jr">Mid-Level</label>
+
+			<input type="radio" id = "sr" 
+		name="nivel" value = "senior">
+			<label for = "jr">Senior</label>
+			<br><br>
+
+			<p>Restricciones alimentarias:</p>
+			
+			<input type="checkbox" id = "vegan" 
+			name="dieta" value = "vegano">
+			<label for = "vegan">Vegano</label>
+
+			<input type="checkbox" id = "gluten" 
+			name="dieta" value = "gluten">
+			<label for = "gluten">Sin Gluten</label>
+
+			<br><br>
+
+			<label for = "llegada">Fecha de llegada:</label>
+			<input type="date" id = "llegada" 
+			name="llegada" min = "2026-10-14" max = "2026-10-15">
+
+		</fieldset>
+
+		<fieldset>
+			<legend>Personaliza tu Badge</legend>
+
+			<label for = "color">Color Favorito: </label>
+
+			<input type="color" id = "color" 
+			name="color_badge" value = "#ff0000">
+			<br><br>
+
+			<label for = "felicidad">Nivel de entusiasmo (1 - 10)</label>
+			
+			<input type="range" id = "felicidad" 
+			name="entusiasmo" min = "1" max = "10">
+		</fieldset>
+
+		<p>
+			<label for = "pais">País de Orígen</label>
+			<input list="países" id = "pais"
+			 name="pais">
+
+			 <datalist id = "paises">
+			 	<option value = "España">
+			 	<option value = "Japón">
+			 	<option value = "Argentina">
+			 	<option value = "Colombia">
+			 </datalist>
+
+		</p>
+
+		<p>
+			<label for = "Comentarios">Comentarios Extra:</label>
+			<br>
+			<textarea id = "comentarios" name = "comentarios"
+			rows = "4" cols = "50" placeholder = "Escribe aquí"> 
+			</textarea>
+		</p>
+
+		<button type = "Submit">¡Inscribirse!</button>
+		<button type = "reset">Borrar todo</button>
+			
+		</form>
+
+
+		
+	</section>
+
+	</main>
+
+	<footer>
+		<p>© 2026 Tech Summit Corp.</p>
+	</footer>
+
+</body>
+</html>
